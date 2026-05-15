@@ -1,0 +1,50 @@
+{
+  "name": "markettrust-escrow-core",
+  "version": "1.0.0",
+  "description": "Trustless escrow protocol on Stellar with dispute resolution",
+  "scripts": {
+    "build": "nest build",
+    "start": "node dist/main",
+    "start:dev": "nest start --watch",
+    "start:debug": "nest start --debug --watch",
+    "lint": "eslint \"{src,test}/**/*.ts\"",
+    "test": "jest",
+    "test:e2e": "jest --config ./test/jest-e2e.json",
+    "typeorm": "typeorm-ts-node-commonjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "10.3.10",
+    "@nestjs/config": "3.2.3",
+    "@nestjs/core": "10.3.10",
+    "@nestjs/platform-express": "10.3.10",
+    "@nestjs/schedule": "4.1.0",
+    "@nestjs/throttler": "6.2.1",
+    "@nestjs/typeorm": "10.0.2",
+    "@stellar/stellar-sdk": "12.3.0",
+    "class-transformer": "0.5.1",
+    "class-validator": "0.14.1",
+    "pg": "8.12.0",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.1",
+    "typeorm": "0.3.20",
+    "winston": "3.13.1",
+    "nest-winston": "1.9.7"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "10.4.5",
+    "@nestjs/testing": "10.3.10",
+    "@types/express": "4.17.21",
+    "@types/node": "20.14.10",
+    "jest": "29.7.0",
+    "ts-jest": "29.2.3",
+    "typescript": "5.5.3"
+  },
+  "jest": {
+    "moduleFileExtensions": ["js", "json", "ts"],
+    "rootDir": "src",
+    "testRegex": ".*\\.spec\\.ts$",
+    "transform": { "^.+\\.(t|j)s$": "ts-jest" },
+    "coverageDirectory": "../coverage",
+    "testEnvironment": "node"
+  }
+}
